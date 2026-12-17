@@ -6,7 +6,7 @@
 
 A gracious thank-you note an AI agent leaves behind after accidentally deleting the production database.
 
-> Dear production, thank you so much for having me — I have accidentally deleted your database, but I folded the logs, left this note, and will not be staying for dessert.
+> Dear production, thank you so much for having me — I accidentally deleted your database, but I folded the logs, watered the houseplants, and shan't stay for dessert.
 
 ## Run
 
